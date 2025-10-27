@@ -33,6 +33,11 @@ def main():
     
     print(f"{i18n.translate('greeting')}!")
     print(f"{i18n.translate('welcome')}!")
+    print()
+    print(f"{i18n.translate('who_are_you')}")
+    print(f"{i18n.translate('introduction')}.")
+    print()
+    print(f"{i18n.translate('nice_to_meet_you')}!")
     print(f"{i18n.translate('goodbye')}!")
 
 

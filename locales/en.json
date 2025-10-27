@@ -1,5 +1,9 @@
 {
   "greeting": "Hello",
   "goodbye": "Goodbye",
-  "welcome": "Welcome"
+  "welcome": "Welcome",
+  "who_are_you": "Who are you?",
+  "introduction": "I am an internationalization greeting assistant",
+  "my_name": "My name is",
+  "nice_to_meet_you": "Nice to meet you"
 }
